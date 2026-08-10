@@ -1,0 +1,6 @@
+opencv-python
+numpy
+scipy
+mediapipe
+pyqt5
+pyqtgraph
